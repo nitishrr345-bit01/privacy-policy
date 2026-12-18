@@ -1,0 +1,876 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Official privacy policy and purchase terms for VoidBoundX:Premium by NKRBT9STUDIOS.">
+
+    <meta name="author" content="NKRBT9STUDIOS">
+
+    <title>VoidBoundX:Premium | Privacy Policy</title>
+
+    <style>
+        :root {
+            --background: #070b18;
+            --surface: #10182b;
+            --border: #263651;
+            --gold: #f5cf78;
+            --blue: #83c9ff;
+            --text: #e7edf8;
+            --muted: #a8b6ce;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.8;
+        }
+
+        .container {
+            width: min(92%, 920px);
+            margin: auto;
+            overflow-wrap: anywhere;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 20px;
+            background: linear-gradient(
+                140deg,
+                #121e3b,
+                #080e20,
+                #17172d
+            );
+            border-bottom: 1px solid var(--border);
+        }
+
+        .studio {
+            color: var(--gold);
+            font-size: 14px;
+            font-weight: 700;
+            letter-spacing: 4px;
+        }
+
+        h1 {
+            margin: 18px 0 8px;
+            font-size: clamp(32px, 7vw, 54px);
+            line-height: 1.2;
+            font-weight: 800;
+            color: #ffffff;
+        }
+
+        .premium {
+            color: var(--gold);
+        }
+
+        .subtitle {
+            color: var(--blue);
+            font-size: 21px;
+            font-weight: 600;
+        }
+
+        .tagline {
+            color: var(--gold);
+            font-style: italic;
+            font-size: 16px;
+            margin-top: 18px;
+        }
+
+        .date {
+            font-size: 14px;
+            color: var(--muted);
+        }
+
+        main {
+            padding: 35px 0;
+        }
+
+        section {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 26px;
+            margin-bottom: 20px;
+            scroll-margin-top: 20px;
+        }
+
+        h2 {
+            color: var(--gold);
+            font-size: 22px;
+            line-height: 1.4;
+            margin: 0 0 15px;
+        }
+
+        h3 {
+            color: var(--blue);
+            font-size: 18px;
+            margin-top: 24px;
+        }
+
+        p {
+            margin: 12px 0;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
+        strong {
+            color: #ffffff;
+        }
+
+        a {
+            color: var(--blue);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        a:hover {
+            color: var(--gold);
+        }
+
+        a:focus-visible {
+            outline: 3px solid var(--gold);
+            outline-offset: 5px;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+            margin-bottom: 30px;
+        }
+
+        nav a {
+            background: #14223c;
+            padding: 9px 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            border: 1px solid var(--border);
+            font-size: 14px;
+        }
+
+        .highlight {
+            background: #122b36;
+            border-left: 4px solid #56d6bd;
+            padding: 18px;
+            border-radius: 8px;
+            margin-top: 18px;
+        }
+
+        .refund-box {
+            background: #302719;
+            border: 1px solid #806638;
+            border-left: 5px solid var(--gold);
+            padding: 20px;
+            border-radius: 10px;
+            margin: 18px 0;
+        }
+
+        .notice {
+            background: #202b43;
+            border-left: 4px solid var(--blue);
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 18px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        footer strong {
+            color: var(--gold);
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 45px 15px;
+            }
+
+            section {
+                padding: 19px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            body {
+                font-size: 16px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+        }
+
+        @media print {
+            body, header, section,
+            .highlight, .refund-box, .notice {
+                background: white;
+                color: black;
+                border-color: #cccccc;
+            }
+
+            h1, h2, h3, strong, a,
+            .studio, .premium, .subtitle,
+            .tagline, .date, footer {
+                color: black;
+            }
+
+            nav {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+
+        <div class="studio">NKRBT9STUDIOS</div>
+
+        <h1>
+            VoidBoundX<span class="premium">:Premium</span>
+        </h1>
+
+        <div class="subtitle">
+            Privacy Policy &amp; Purchase Terms
+        </div>
+
+        <p class="tagline">
+            “Only Billionaires and Future Trillionaires Dare to Play”
+        </p>
+
+        <p class="date">
+            Last updated
+            <time datetime="2026-12-18">18 December 2026</time>
+        </p>
+
+        <p class="date">
+            Microsoft Windows &amp; Android
+        </p>
+
+    </div>
+</header>
+
+<main class="container">
+
+    <nav aria-label="Policy sections">
+        <a href="#privacy">Privacy</a>
+        <a href="#club">Billionaires Club</a>
+        <a href="#information">Information</a>
+        <a href="#security">Data Security</a>
+        <a href="#deletion">Delete Data</a>
+        <a href="#refunds">Refund Policy</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="privacy">
+
+        <h2>1. Introduction</h2>
+
+        <p>
+            Welcome to <strong>VoidBoundX:Premium</strong>,
+            developed and published by
+            <strong>NKRBT9STUDIOS (BT9STUDIOS)</strong>.
+        </p>
+
+        <p>
+            We respect your privacy and are committed to
+            transparency regarding the information used by
+            our game.
+        </p>
+
+        <p>
+            This Privacy Policy explains how VoidBoundX:Premium
+            for Windows and VoidBoundX for Android handle
+            player information, local game records, optional
+            profiles, purchases and privacy preferences.
+        </p>
+
+        <div class="highlight">
+            <strong>Privacy comes first.</strong>
+            You can play the game offline without creating
+            a player profile or providing personal information.
+        </div>
+
+    </section>
+
+    <section id="club">
+
+        <h2>2. Billionaires Club and Empire Value</h2>
+
+        <p>
+            VoidBoundX:Premium features a fictional universe
+            of strategic expansion, interstellar conquest
+            and virtual empire building.
+        </p>
+
+        <p>
+            The promotional tagline
+            <strong>
+                “Only Billionaires and Future Trillionaires
+                Dare to Play”
+            </strong>
+            represents ambition, imagination and strategic
+            achievement within the game.
+        </p>
+
+        <p>
+            There is no real-world income, wealth or financial
+            qualification required to play.
+        </p>
+
+        <p>
+            We do not require players to provide any of the
+            following information.
+        </p>
+
+        <ul>
+            <li>Personal income or salary information</li>
+            <li>Real-world net worth</li>
+            <li>Bank account information</li>
+            <li>Investment or financial portfolios</li>
+            <li>Proof of billionaire or trillionaire status</li>
+            <li>Financial statements or wealth certificates</li>
+        </ul>
+
+        <p>
+            The Billionaires Club, Empire Value, virtual credits,
+            conquered planets and player rankings represent
+            achievements within the fictional game environment.
+        </p>
+
+        <p>
+            Virtual game credits have no real-world monetary
+            value and cannot be redeemed for cash.
+            The game provides no financial investment services
+            or real-world financial returns.
+        </p>
+
+        <p>
+            Billionaires Club records remain on the player's
+            device and are not published through an online
+            leaderboard.
+        </p>
+
+    </section>
+
+    <section id="information">
+
+        <h2>3. Information Stored by the Game</h2>
+
+        <h3>Optional player profile</h3>
+
+        <p>
+            Players may voluntarily create a local profile
+            through the User section of the game.
+        </p>
+
+        <p>
+            An optional profile may contain the following
+            information.
+        </p>
+
+        <ul>
+            <li>Player name or nickname</li>
+            <li>Player-provided email address</li>
+            <li>Randomly generated local player identifier</li>
+        </ul>
+
+        <p>
+            The player name may appear on the Empire Value,
+            Conquered Planets and Billionaires Club screens.
+        </p>
+
+        <p>
+            The email address is displayed on the User screen.
+            The game checks its format and does not use it
+            for marketing, advertising or automated email
+            communication.
+        </p>
+
+        <h3>Gameplay information</h3>
+
+        <p>
+            The game stores information required to maintain
+            your gameplay experience.
+        </p>
+
+        <ul>
+            <li>Game progress and checkpoints</li>
+            <li>Player scores and achievements</li>
+            <li>Conquered planets and Empire Value</li>
+            <li>Virtual credits and resources</li>
+            <li>Spaceships and unlocked upgrades</li>
+            <li>Game preferences and control settings</li>
+            <li>Music and sound preferences</li>
+            <li>Local rankings and player records</li>
+        </ul>
+
+        <p>
+            This information allows you to continue playing
+            from your previous progress.
+        </p>
+
+    </section>
+
+    <section id="sharing">
+
+        <h2>4. Data Collection and Sharing</h2>
+
+        <p>
+            VoidBoundX is designed to support offline gameplay
+            and local data storage.
+        </p>
+
+        <p>
+            NKRBT9STUDIOS does not receive your locally stored
+            player profile or gameplay records through the game.
+        </p>
+
+        <ul>
+            <li>No sale of local player information</li>
+            <li>No third-party advertising services</li>
+            <li>No third-party gameplay analytics services</li>
+            <li>No advertising-based player profiling</li>
+            <li>No compulsory online registration</li>
+            <li>No automatic upload of player scores</li>
+            <li>No developer-operated cloud save service</li>
+        </ul>
+
+        <p>
+            Anyone with access to your unlocked device and
+            game may be able to view your locally stored
+            profile and gameplay records.
+        </p>
+
+    </section>
+
+    <section id="security">
+
+        <h2>5. Data Storage and Security</h2>
+
+        <h3>Microsoft Windows</h3>
+
+        <p>
+            On Windows, the game stores player profiles,
+            game progress and preferences in the local
+            application data folder.
+        </p>
+
+        <p>
+            The game encrypts player profiles and progress
+            and checks the integrity of encrypted save files
+            when loading them.
+        </p>
+
+        <p>
+            The encryption key is stored in the same Windows
+            user data folder. Someone with access to that
+            folder may also access the key.
+        </p>
+
+        <h3>Android</h3>
+
+        <p>
+            On Android, the game stores its information in
+            private application storage.
+        </p>
+
+        <p>
+            Player profiles and progress are encrypted using
+            a key managed through Android Keystore.
+        </p>
+
+        <h3>Data retention</h3>
+
+        <p>
+            Your local information remains on your device
+            until you delete the relevant data or remove
+            the application and its associated data.
+        </p>
+
+        <p>
+            The game may retain a previous local save to
+            assist recovery following an interrupted save
+            operation.
+        </p>
+
+        <p>
+            We recommend protecting your device with appropriate
+            operating system security and access controls.
+        </p>
+
+    </section>
+
+    <section id="deletion">
+
+        <h2>6. Access, Correction and Data Deletion</h2>
+
+        <p>
+            You may view and update your local player profile
+            through the User section of the opening menu.
+        </p>
+
+        <p>
+            To update your information, edit your player name
+            or email address and select
+            <strong>Register / Save</strong>.
+        </p>
+
+        <h3>Delete data on Windows</h3>
+
+        <ol>
+            <li>Open VoidBoundX:Premium.</li>
+
+            <li>Select <strong>User</strong>.</li>
+
+            <li>Select <strong>Privacy Policy</strong>.</li>
+
+            <li>Select <strong>Open Save Folder</strong>.</li>
+
+            <li>
+                Leave the folder open in File Explorer
+                and close the game.
+            </li>
+
+            <li>
+                Delete only the contents of the VoidBoundX
+                save folder opened by the game, including
+                hidden save files.
+            </li>
+
+            <li>
+                If required, permanently remove those
+                specific files from the Recycle Bin.
+            </li>
+        </ol>
+
+        <h3>Delete data on Android</h3>
+
+        <ol>
+            <li>Open your device Settings.</li>
+            <li>Select Apps.</li>
+            <li>Choose VoidBoundX.</li>
+            <li>Select Storage or Storage &amp; cache.</li>
+            <li>Select Clear storage or Clear data.</li>
+            <li>Confirm the deletion.</li>
+        </ol>
+
+        <p>
+            Android menu names may vary depending on your
+            device manufacturer and operating system version.
+        </p>
+
+        <div class="notice">
+            <strong>Important</strong>
+            <p>
+                Deleting local game data removes your saved
+                progress, player profile, scores, achievements,
+                settings and local recovery saves.
+            </p>
+            <p>
+                NKRBT9STUDIOS cannot restore deleted local
+                records because we do not maintain a server
+                copy of your game progress.
+            </p>
+        </div>
+
+    </section>
+
+    <section id="purchases">
+
+        <h2>7. Premium Purchases and Payment Information</h2>
+
+        <p>
+            VoidBoundX:Premium is offered as a premium
+            entertainment product.
+        </p>
+
+        <p>
+            Purchases, payment processing, billing, transaction
+            records and associated store account information
+            are managed by the platform through which you
+            purchase the game.
+        </p>
+
+        <p>
+            The game does not receive your complete payment
+            card details or banking credentials.
+        </p>
+
+        <p>
+            Please review the applicable platform privacy
+            statements for further information.
+        </p>
+
+        <ul>
+            <li>
+                <a href="https://www.microsoft.com/en-us/privacy/privacystatement"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Microsoft Privacy Statement
+                </a>
+            </li>
+
+            <li>
+                <a href="https://policies.google.com/privacy"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google Privacy Policy
+                </a>
+            </li>
+        </ul>
+
+    </section>
+
+    <section id="refunds">
+
+        <h2>8. No Additional Refund Policy</h2>
+
+        <div class="refund-box">
+
+            <strong>ALL PURCHASES ARE FINAL, SUBJECT TO
+            APPLICABLE LAW AND STORE REFUND POLICIES.</strong>
+
+            <p>
+                NKRBT9STUDIOS does not offer additional
+                voluntary refunds for purchases of
+                VoidBoundX:Premium.
+            </p>
+
+            <p>
+                The game does not provide an in-game refund,
+                cancellation or cash redemption option.
+            </p>
+
+        </div>
+
+        <p>
+            Before purchasing, players are encouraged to
+            review the game description, screenshots,
+            gameplay features, pricing, supported platforms
+            and minimum system requirements.
+        </p>
+
+        <p>
+            The following actions do not automatically
+            initiate a refund.
+        </p>
+
+        <ul>
+            <li>Uninstalling the game</li>
+            <li>Deleting a local player profile</li>
+            <li>Deleting saved gameplay progress</li>
+            <li>Discontinuing use of the game</li>
+            <li>Losing virtual credits or game progress</li>
+            <li>Failing to complete a game challenge</li>
+        </ul>
+
+        <p>
+            Refund eligibility is determined by applicable
+            consumer protection laws, the terms of your
+            purchase and the policies of the store through
+            which the game was purchased.
+        </p>
+
+        <p>
+            This policy does not exclude, restrict or
+            override any mandatory consumer rights,
+            statutory guarantees or remedies available
+            under applicable law.
+        </p>
+
+        <h3>Official refund information</h3>
+
+        <ul>
+            <li>
+                <a href="https://support.microsoft.com/en-us/accounts-billing/subscriptions/get-a-refund-for-apps-and-games-purchased-from-microsoft-store"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Microsoft Store Refund Policy
+                </a>
+            </li>
+
+            <li>
+                <a href="https://support.google.com/googleplay/answer/15574908?hl=en"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Google Play Refund Policy
+                </a>
+            </li>
+        </ul>
+
+    </section>
+
+    <section id="website">
+
+        <h2>9. Website Hosting and External Services</h2>
+
+        <p>
+            This Privacy Policy is hosted using GitHub Pages.
+            When you visit this website, GitHub may process
+            technical information, including your IP address,
+            for security and service operation.
+        </p>
+
+        <p>
+            This page does not include advertising scripts,
+            third-party analytics scripts or registration
+            forms.
+        </p>
+
+        <p>
+            External websites linked from this page operate
+            under their own privacy policies.
+        </p>
+
+        <p>
+            <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub General Privacy Statement
+            </a>
+        </p>
+
+    </section>
+
+    <section id="changes">
+
+        <h2>10. Changes to This Policy</h2>
+
+        <p>
+            NKRBT9STUDIOS may update this Privacy Policy
+            and purchase information to reflect changes
+            in gameplay features, data practices, platform
+            requirements or applicable laws.
+        </p>
+
+        <p>
+            Updated versions will be published on this page
+            with a revised update date.
+        </p>
+
+        <p>
+            Players are encouraged to review this page
+            periodically for relevant changes.
+        </p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>11. Contact and Privacy Support</h2>
+
+        <p>
+            For privacy questions, technical assistance,
+            data concerns or purchase-related enquiries,
+            please contact our studio.
+        </p>
+
+        <p>
+            <strong>Developer and Publisher</strong><br>
+            NKRBT9STUDIOS
+        </p>
+
+        <p>
+            <strong>Studio</strong><br>
+            BT9STUDIOS
+        </p>
+
+        <p>
+            <strong>Game</strong><br>
+            VoidBoundX:Premium
+        </p>
+
+        <p>
+            <strong>Support Email</strong><br>
+            <a href="mailto:bt9studio369@gmail.com">
+                bt9studio369@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>Official Website</strong><br>
+            <a href="https://bt9studios.com"
+               target="_blank"
+               rel="noopener noreferrer">
+                www.bt9studios.com
+            </a>
+        </p>
+
+        <p>
+            When you contact us by email, we receive your
+            email address, message and any attachments you
+            voluntarily provide.
+        </p>
+
+        <p>
+            Our email service provider processes this
+            correspondence so that we can respond to
+            your enquiry.
+        </p>
+
+        <p>
+            You may contact us to request access, correction
+            or deletion of your support correspondence.
+        </p>
+
+        <p>
+            Please do not send banking credentials,
+            passwords, financial documents or encryption
+            keys through email.
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <strong>VOIDBOUNDX:PREMIUM</strong>
+
+    <p>Only Billionaires and Future Trillionaires Dare to Play.</p>
+
+    <p>
+        &copy; 2026 NKRBT9STUDIOS. All rights reserved.
+    </p>
+
+    <p>
+        Privacy Policy &amp; Purchase Terms
+    </p>
+
+</footer>
+
+</body>
+</html>
